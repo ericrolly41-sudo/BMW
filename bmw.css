@@ -1,0 +1,378 @@
+body{
+    margin: 0px;
+
+}
+.header{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+
+    
+
+}
+.head{
+    width: 93%;
+    height: 59px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-left: 20px;
+    
+}
+#ul{
+    width:100% ;
+    display: flex;
+    list-style-type: none;
+    color: white;
+    align-items: center;
+    margin-right:900px ;
+    gap: 25px;
+    color: black;
+}
+.section1{
+    
+    background-image:url("./images/index-banner-v4_16to7.webp") ;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.section1-main{
+    height: 730px;
+    width: 100px;
+    display: flex;
+    flex-direction: column; 
+    margin-right: 1100px;
+}
+.txt1{
+    font-weight: 6px;
+    font-size: 20px;
+    color: white;
+    margin-top: 100px;
+    
+}
+.txt2{
+    font-weight: 900px;
+    font-size: 200px;
+    color: white;
+    margin-bottom: 80px;
+}
+  #sec1-btn{ 
+    width: 200px;
+    height:50px ;
+    border-radius:5px ;
+    border: none;    
+    margin-bottom: 50px;
+    color:white ;
+    background-color: #1c69d4;
+    
+}
+.section2{
+    
+    position: relative;
+    width:100% ;
+    height: 730px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url(./images/P90589741-the-new-bmw-3-series-long-wheelbase-02-2025-2198px.jpg) ;
+    background-size: 100% 730px;
+    
+   
+}
+
+.section2-main {
+  position: relative;
+  color: white;
+  margin-left: 50%;
+  max-width: 500px;
+}
+
+.txt11{
+  letter-spacing: 6px;
+  font-size: 24px;
+  opacity: 0.85;
+  margin-bottom: 10px;
+  color: #3d1111;
+}
+
+.txt22{
+  font-size: 200px;
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.txt33 {
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  color: #eeeeee;
+}
+
+.sec2-btn {
+  background: #2d6cdf;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 16px 28px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sec2-btn:hover {
+  background: #1f56b8;
+  transform: translateY(-2px);
+} 
+
+
+.section3 {
+  position: relative;
+  height: 730px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("./images/GKL_Web_Banner_3000_3000_new_3to1.webp") center/cover no-repeat;
+  background-size: 100% 660px;
+  
+}
+
+
+
+.section3-main {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  margin-left:-50%;
+}
+
+.section3-main h1 {
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.section3-main p {
+  font-size: 18px;
+  letter-spacing: 6px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+  color: white;
+}
+
+
+.sec3-btn {
+  padding: 16px 34px;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sec3-btn:hover {
+  background: white;
+  color: black;
+}
+
+
+.section4{
+    
+    position: relative;
+    width:100% ;
+    height: 730px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url(./images/3000x3000_1-1_3to1.webp) ;
+    background-size: 100% 730px;
+    
+   
+}
+
+.section4-main {
+  position: relative;
+  color: white;
+  margin-left: -50%;
+  max-width: 500px;
+}
+
+.t1{
+  letter-spacing: 6px;
+  font-size: 24px;
+  opacity: 0.85;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.t2{
+  font-size: 200px;
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.t3 {
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  color: #eeeeee;
+}
+.t4 {
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  color: #eeeeee
+}
+.sec4-btn {
+  padding: 16px 34px;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sec4-btn:hover {
+  background: white;
+  color: black;
+}
+
+.section5{
+    width: 100%;
+    height: 580px;
+    display: flex;
+    justify-content: center;
+
+}
+.section5-main{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    margin-top: 40px;
+    margin-left: 50px;
+    ;
+    
+}
+.sec5-div1{
+    
+}
+.sec5-div2{
+    display: flex;
+    flex-direction: column;
+    margin-left: 60px;
+    justify-content: center;
+    
+}
+.paragraph{
+    width: 100%;
+    margin-top: 300px;
+}
+#sec5-img{
+    width: 755px;
+    height: 500px;
+}
+
+
+.section6 {
+  background: #fafafa;
+  padding: 40px 60px;
+}
+
+.section6-main{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.logo {
+  width: 52.33px;
+  height: 52.33px;
+}
+
+.section6-main1 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+
+.s6 h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.s6 a {
+  display: block;
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.s6 a:hover {
+  color: #000;
+  padding-left: 4px;
+}
+
+.spaced {
+  margin-top: 30px;
+}
+.section7{
+  width: 100%;
+  height: 29px;
+  background-color: #fafafa;
+ 
+  display: flex;
+  justify-content:center;
+}
+.img6{
+  height:20%;
+  width:50%;
+   margin-left: 1200px; 
+   
+}
+.img7{
+  width: 28px;
+  height:28px ;
+
+
+}
+.footer{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:black;
+    background-color: #fafafa;
+    
+}
+
+
+
+
+
+
+
+
+
